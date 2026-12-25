@@ -1,4 +1,4 @@
-Python Assessment – File Handling
+Assessment – File Handling
 
 Q1. Write a program to read a file and display its contents.
 
